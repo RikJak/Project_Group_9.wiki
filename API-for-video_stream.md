@@ -1,0 +1,12 @@
+Requests:
+1. http://SERVER_IP:PORT/video_feed
+2. http://SERVER_IP:PORT/settings
+3. http://SERVER_IP:PORT/shutdown_stream
+
+1. Will show the video feed in the webbrowser. email and api_key has to be send as parameters.
+Example: 130.237.215.167:5000/?api_key=Db-fNOW05Mwe4dcN8AhRdNPRSCtQi8PUInt5Uy3Q&email=mhild@kth.se
+2. Send parameters res_x, res_y go get the resolution you want. The Server has to be turned off for this function to work!
+Example: 130.237.215.167:8000/settings?res_x=1920&res_y=1080
+3. Will turn the stream off, has to be used if the server is on and the resolution has be be changed.The email and api_key has to be sent
+Example: 130.237.215.167:8000/shutdown_stream?api_key=Db-fNOW05Mwe4dcN8AhRdNPRSCtQi8PUInt5Uy3Q&email=mhild@kth.se
+
