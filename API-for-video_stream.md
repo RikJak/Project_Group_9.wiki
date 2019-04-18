@@ -1,4 +1,5 @@
 Requests:
+Standard port 8000
 1. http://SERVER_IP:PORT/video_feed
 1. http://SERVER_IP:PORT/settings
 1. http://SERVER_IP:PORT/shutdown_stream
