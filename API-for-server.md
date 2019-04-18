@@ -1,5 +1,5 @@
 Request for the server:
-Standard 5000.
+Standard port 5000.
 1. http://SERVER_IP:PORT/
 2. http://SERVER_IP:PORT/reboot
 2. http://SERVER_IP:PORT/photo
