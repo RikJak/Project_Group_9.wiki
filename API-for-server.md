@@ -25,3 +25,9 @@ Standard port **5000**.
 ### 6. Command to start the sensor server! Validation is needed to start the sensor server
 **Example:** 130.237.215.167:5000/start_sensor?api_key=Db-fNOW05Mwe4dcN8AhRdNPRSCtQi8PUInt5Uy3Q&email=mhild@kth.se\
 **Response:** {"port": 6000, "server_ip": "130.237.215.167"}
+
+## Private API, this is used for communication from other severs on the raspberry and can only be reached from the raspberry
+7. http://SERVER_IP:PORT/photo
+### Will take a photo and save it on the raspberry
+8. http://SERVER_IP:PORT/motion_photo
+### Will take a photo and save it on the raspberry. It will also send the picture to the webserver.
