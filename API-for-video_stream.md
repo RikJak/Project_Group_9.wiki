@@ -12,5 +12,5 @@ Standard port **8000**
 **Response:** {"msg": "ok", "res": "1920x1080"}
 ### 3. Will turn the stream off, has to be used if the server is on and the resolution has be be changed.The email and api_key has to be sent.
 **Example:** 130.237.215.167:8000/shutdown_stream?api_key=Db-fNOW05Mwe4dcN8AhRdNPRSCtQi8PUInt5Uy3Q&email=mhild@kth.se\
-**Response:** :ok
+**Response:** :ok, 200 OR '', 403
 
