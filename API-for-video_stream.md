@@ -13,6 +13,5 @@ Body: {"res_x":1920,"res_y":1080}\
 **Response:** {"msg": "ok", "res": "1920x1080"}
 ### 3. Will turn the stream off, has to be used if the server is on and the resolution has be be changed.The email and api_key has to be sent.
 **Example:** 130.237.215.167:8000/shutdown_stream\
-Body: {"api_key"="key", "email"="test@example.com"}\
 **Response:** :ok, 200 OR '', 403
 
