@@ -8,10 +8,12 @@ Standard port **5000**.
 1. http://SERVER_IP:PORT/start_sensor
 
 ### 1. Will start the video stream server
-**Example:** 130.237.215.167:5000/?api_key=Db-fNOW05Mwe4dcN8AhRdNPRSCtQi8PUInt5Uy3Q&email=mhild@kth.se\
+**Example:** 130.237.215.167:5000/ \
+Body: {"api_key"="key", "email"="test@example.com"}\
 **Response:** {"port": 8000, "server_ip": "130.237.215.167"}
 ### 2.Rebooting the raspberry. This can be used if something is wrong! email and api_key is used for validation. There will not be a response because the raspberry will reboot
-**Example:** 130.237.215.167:5000/reboot?api_key=Db-fNOW05Mwe4dcN8AhRdNPRSCtQi8PUInt5Uy3Q&email=mhild@kth.se\
+**Example:** 130.237.215.167:5000/reboot\
+Body: {"api_key"="key", "email"="test@example.com"}\
 **Response:** There was an error connecting
 ### 3. Will send the MAC address of the raspberry
 **Example:** 130.237.215.167:5000/get_MAC\
@@ -23,7 +25,8 @@ Standard port **5000**.
 **Example:** 130.237.215.167:5000/register\
 **Response:** {"MAC_address": "0xb827eb35ffde"}
 ### 6. Command to start the sensor server! Validation is needed to start the sensor server
-**Example:** 130.237.215.167:5000/start_sensor?api_key=Db-fNOW05Mwe4dcN8AhRdNPRSCtQi8PUInt5Uy3Q&email=mhild@kth.se\
+**Example:** 130.237.215.167:5000/start_sensor\
+Body: {"api_key"="key", "email"="test@example.com"}\
 **Response:** {"port": 6000, "server_ip": "130.237.215.167"}
 
 ## Private API, this is used for communication from other severs on the raspberry and can only be reached from the raspberry
