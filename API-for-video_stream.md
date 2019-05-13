@@ -7,7 +7,7 @@ Standard port **8000**
 ### 1. Will show the video feed in the webbrowser. email and api_key has to be send as parameters. This function is locked to the IP that started the server.
 **Example:** 130.237.215.167:8000/video_feed\
 **Response:** It will send a video stream consisting of jpeg files.
-### 3. Send parameters res_x, res_y go get the resolution you want. The Server has to be turned off for this function to work! This function is locked to the IP that started the server.
+### 2. Send parameters res_x, res_y to get the resolution you want. The Server has to be turned off for this function to work! This function is locked to the IP that started the server.
 **Example:** 130.237.215.167:8000/settings?res_x=1920&res_y=1080\
 Body: {"res_x":1920,"res_y":1080}\
 **Response:** {"msg": "ok", "res": "1920x1080"}
